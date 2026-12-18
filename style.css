@@ -14,8 +14,10 @@ body {
   line-height: 1.5;
   color: var(--besedilo);
   
-    background-color: #ff0000;
-    color: #ffffff;
+    
+    background-color: white;
+    color: black;
+
 }
 
 header, main, footer {
