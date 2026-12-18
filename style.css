@@ -13,7 +13,7 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", Ubuntu, sans-serif;
   line-height: 1.5;
   color: var(--besedilo);
-  background: #fff;
+  background: #ff0000;
 }
 
 header, main, footer {
