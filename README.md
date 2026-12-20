@@ -38,7 +38,7 @@ Preverite: dodate dogodek z lokacijo, osvežite stran, lokacija ostane.
 
 Tukaj v README (ikona svinčnika) izpolnite tabelo:
 
-| Napaka | Vzrok | Popravek | Kako sem preverila1. |
+| Napaka | Vzrok | Popravek | Kako sem preverila |
 | --- | --- | --- | --- |
 | 1. Seznam se ne prikaže, v konzoli je napaka. | Napačen selektor `.seznam`, saj ima element v HTML-ju ID in ne razreda. | `.seznam` sem zamenjala z `#seznam`. | Preverila sem, ali se seznam dogodkov pravilno prikaže in ali v konzoli ni več napake. |
 | 2. Po osvežitvi strani (F5) dogodek izgine. | Podatki so bili shranjeni v localStorage brez pretvorbe v JSON. | Uporabila sem `JSON.stringify(dogodki)`. | Dodala sem dogodek, osvežila stran in preverila, ali je dogodek ostal shranjen. Preverila sem tudi Application > Local Storage |
