@@ -38,13 +38,28 @@ Preverite: dodate dogodek z lokacijo, osvežite stran, lokacija ostane.
 
 Tukaj v README (ikona svinčnika) izpolnite tabelo:
 
-| Napaka | Vzrok | Popravek | Kako sem preveril |
-| --- | --- | --- | --- |
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| Napaka | Vzrok | Popravek | Kako sem preverila1. Проверка отображения списка (Napaka 1)
+Нажми F12 на клавиатуре.
 
-Če ste uporabljali AI, dodajte kratek **dnevnik rabe AI**: datum, orodje, povzetek poziva, kaj ste prevzeli in kako ste preverili.
+Перейди во вкладку Console.
+
+Добавь событие через форму на сайте.
+
+Убедись, что событие появилось в списке, счётчик Dogodki увеличился и в консоли нет красных ошибок, связанных с приложением.
+
+Если всё работает, первая ошибка исправлена. |
+| --- | --- | --- | --- |
+| 1. Seznam se ne prikaže, v konzoli je napaka. | Napačen selektor `.seznam`, saj ima element v HTML-ju ID in ne razreda. | `.seznam` sem zamenjala z `#seznam`. | Preverila sem, ali se seznam dogodkov pravilno prikaže in ali v konzoli ni več napake. |
+| 2. Po osvežitvi strani (F5) dogodek izgine. | Podatki so bili shranjeni v localStorage brez pretvorbe v JSON. | Uporabila sem `JSON.stringify(dogodki)`. | Dodala sem dogodek, osvežila stran in preverila, ali je dogodek ostal shranjen. Preverila sem tudi Application > Local Storage |
+| 3. Dogodki niso urejeni po datumu. | Dogodki so bili razvrščeni po nazivu namesto po datumu. | `a.naziv` in `b.naziv` sem zamenjala z `a.datum` in `b.datum`. | Dodala sem dogodke z različnimi datumi in preverila, ali so razvrščeni od najzgodnejšega do najpoznejšega.  |
+
+## Dnevnik rabe AI
+
+- Datum: 18. 12. 2026 in 20. 12. 2026
+- Orodje: ChatGPT-6.2
+- Povzetek poziva: ChatGPT sem prosila za pomoč pri iskanju napak v kodi, razumevanju njihovih vzrokov in pravilnem odpravljanju napak. Uporabila sem ga tudi za prevajanje v slovenščino ter preverjanje slovnične pravilnosti in ustrezne zgradbe stavkov.
+- Kaj sem prevzela: Predlagane popravke vseh treh napak, razlage njihovih vzrokov in jezikovne popravke dokumentacije.
+- Kako sem preverila: Dodala sem dogodke in preverila njihov prikaz, konzolo brskalnika, shranjevanje podatkov v Local Storage, ohranitev dogodkov po osvežitvi strani (F5) in pravilno razvrščanje dogodkov po datumu.
 
 ## 5. Oddaja
 
